@@ -2,7 +2,7 @@
 
 This repository contains my **Software Engineering assignment submission** in PDF format.
 
-📄 **File:** `Hospital_Management_System_AnuvabBiswas_230710007006.pdf`
+ **File:** `Hospital_Management_System_AnuvabBiswas_230710007006.pdf`
 
 The assignment is based on the topic: **Hospital Management System (HMS)** using the **Incremental SDLC Model**.
 
